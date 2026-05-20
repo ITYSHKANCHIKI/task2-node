@@ -1,0 +1,7 @@
+{
+  "modules": [
+    "logger",
+    "report",
+    "export"
+  ]
+}
